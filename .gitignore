@@ -1,5 +1,12 @@
-api/api_keys.json
+# Your business data and everything generated from it stays out of Git
 data/*.csv
+artifacts/*
+!artifacts/.gitkeep
+
+# Python / editor files
 __pycache__/
 *.pyc
 .env
+.venv/
+venv/
+.DS_Store
